@@ -36,7 +36,7 @@ This sheet shows the counter itself, with the decoder drawn as a block. The cloc
 The chip-level schematic: two decade counters of four 74LS76 each, the 74LS00 and 74LS08 clear logic, two 74LS47 drivers with their segment resistors, and the reset network.
 
 <img width="2020" height="1420" alt="schematic" src="https://github.com/user-attachments/assets/c3a3a5ca-2ef0-4e1c-97b2-b01e89c73321" />
-A printable PDF of the same drawing is in the repository as [Project Logic 2.pdf](https://github.com/user-attachments/files/36298069/Project.Logic.2.pdf).
+A printable PDF (https://github.com/user-attachments/files/36298069/Project.Logic.2.pdf).
 
 ### A note on the drawing and the built circuit
 
